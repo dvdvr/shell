@@ -1,0 +1,35 @@
+# Ejecutables
+shell
+*.out
+a.out
+
+# Archivos objeto
+*.o
+*.obj
+
+# Archivos de compilación
+*.a
+*.so
+*.dylib
+
+# Archivos de depuración
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Editor y IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Core dumps
+core
+core.*
+
+# Archivos temporales
+*.tmp
+*.bak
