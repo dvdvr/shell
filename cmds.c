@@ -39,6 +39,14 @@ extern void cmd_writefile(char **);
 extern void cmd_read(char **);
 extern void cmd_write(char **);
 extern void cmd_recurse(char **);
+//p3
+extern void cmd_uid(char **);
+extern void cmd_envvar(char **);
+extern void cmd_showenv(char **);
+extern void cmd_fork(char **);
+extern void cmd_exec(char **);
+extern void cmd_jobs(char **);
+extern void cmd_deljobs(char **);
 
 struct cmd cmds[] = {
     //p0
@@ -78,6 +86,14 @@ struct cmd cmds[] = {
     {"readfile", cmd_readfile, "readfile fiche addr cont: Lee cont bytes desde fich a la direccion addr"},
     {"writefile", cmd_writefile, "writefile [-o] fiche addr cont: Escribe cont bytes desde la direccion addr a fich (-o sobreescribe)"},
     {"read", cmd_read, "read df addr cont: Transfiere cont bytes del fichero descrito por df a la dirección addr"},
-    {"write", cmd_write, "write df addr cont: Transfiere cont bytes desde la dirección addr al fichero descrito por df"},
+    {"write", cmd_write, "write df addr cont: Transfiere cont bytes desde la adirección addr al fichero descrito por df"},
     {"recurse", cmd_recurse, "recurse [n]: Invoca a la funcion recursiva n veces"},
+    //p3
+    /*{"uid", cmd_uid, "uid [-get|-set] [-l] [id]: Accede a las credenciales del proceso que ejecuta el shell\n-get: Muestra las credenciales\n-set id: Establece la credencial al valor numerico id\n-set -l id: Establece la credencial a login id"},
+    {"envvar", cmd_envvar, "envvar [-show|-change|-subs]: Muestra, cambia o sustituye variables de entorno\n-show var: Muestra el valor y las direcciones de la variable de entorno var\n-change [-a|-e|-p] var val: Cambia el valor de var a val\n-subs [-a|-e] var1 var2 val: Sustituye var1 por var2 con valor val\n\t-a indica acceso por tercer arg de main\n\t-e indica acceso por environ\n\t-p indica acceso por putenv"},
+    {"showenv", cmd_showenv, "showenv : Muestra todas las variables de entorno"},
+    {"fork", cmd_fork, "fork: El shell hace fork y queda en espera a que su hijo termine"},
+    {"exec", cmd_exec, "exec VAR1 VAR2 ..prog args....[@pri]: Ejecuta, sin crear proceso, prog con argumentos en un entorno que contiene solo las variables VAR1, VAR2..."},
+    {"jobs", cmd_jobs, "jobs: Lista los procesos en segundo plano"},
+    {"deljobs", cmd_deljobs, "deljobs [-term][-sig]: Elimina los procesos de la lista procesos en sp\n-term: los terminados\n-sig: los terminados por senal"},*/
     {NULL, NULL, NULL}};
