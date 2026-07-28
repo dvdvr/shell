@@ -1,4 +1,5 @@
 # Simple Shell
+> Proyecto académico desarrollado para la asignatura de Sistemas Operativos, del grado de Ingeniería Informática de la UDC.
 
 Una implementación básica de una shell en C que permite ejecutar comandos del sistema.
 
